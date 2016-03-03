@@ -53,7 +53,7 @@ Diamond
 
 ***
 
-on Golgi  /scratch/mccorkle/TimingTests
+on Golgi 
 10,000 sequences
 
           time diamond makedb --in nruni.samp.1.aaa.fa -d nruni.samp.1.aaa.fa 
