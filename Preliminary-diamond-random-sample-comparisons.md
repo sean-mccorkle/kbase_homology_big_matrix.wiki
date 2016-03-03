@@ -21,9 +21,9 @@
 
 
 
-![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/Images/bp_counts.png)
-![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/Images/kpm_counts.png)
-![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/Images/nruni_counts.png)
+![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/blob/master/Images/bp_counts.png)
+![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/blob/master/Images/kpm_counts.png)
+![]( https://github.com/sean-mccorkle/kbase_homology_big_matrix/blob/master/Images/nruni_counts.png)
 
         celero UniDiamondTests: wc -l *.counts
           218,953,739 bp.nruni.counts
