@@ -52,8 +52,7 @@ Celero MASTER_PROCESSING/PASS2
 24 Nov 2015
 Celero MASTER_NRDB/fasta
 
-Using modified version of [use_md5.pl](https://github.com/proteinuniverse/homology_service/blob/master/scripts/use_md5.pl)  from [proteinuniverse fork](https://github.com/proteinuniverse/homology_service) of kbase/homology_service
-
+Using modified version of [use_md5.pl](https://github.com/sean-mccorkle/kbase_homology_big_matrix/blob/master/Scripts/use_md5.pl) from kbase homology service
 create input file of files to be processed, tab separated table, two columns, source and file
 
          CoreSEED	CoreSEED.faa
